@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#1c1e20"/>
+  <defs><pattern id="lines" width="2" height="5" patternUnits="userSpaceOnUse"><path d="M0 0h2" stroke="#000" stroke-width="2"/></pattern></defs>
+  <g font-family="monospace" font-size="83" font-weight="bold" fill="#bafe91" letter-spacing="-2">
+    <text x="75" y="275">$ littleshell</text>
+    <path d="M717 210h26v78h-26z"/>
+  </g>
+  <path fill="url(#lines)" d="M0 0H800V500H0z" opacity=".26"/>
+</svg>

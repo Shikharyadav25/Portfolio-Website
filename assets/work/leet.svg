@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#5b37d9"/>
+  <g fill="none" stroke-linecap="round" stroke-width="39">
+    <path d="M-80 300A265 265 0 1 1 196 566" stroke="#4528b0"/>
+    <path d="M-26 300A211 211 0 0 1 376 210" stroke="#8766f8"/>
+    <path d="M28 300A157 157 0 0 1 185 143" stroke="#c9b6ff"/>
+    <path d="M828 245A216 216 0 0 1 413 328" stroke="#4528b0"/>
+    <path d="M774 245A162 162 0 0 1 612 407" stroke="#8766f8"/>
+    <path d="M720 245A108 108 0 0 1 612 353" stroke="#dacdff"/>
+  </g>
+  <text x="400" y="285" text-anchor="middle" font-family="Arial,sans-serif" font-size="98" letter-spacing="-6" font-weight="bold" fill="#fff">Leet Track</text>
+</svg>

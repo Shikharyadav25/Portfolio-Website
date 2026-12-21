@@ -1,515 +1,138 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shikhar Yadav</title>
-    <meta name="description"
-        content="Portfolio of Shikhar Yadav — CS Engineering student building full-stack products and applied ML systems.">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap"
-        rel="stylesheet">
-
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#050505">
+  <title>Shikhar Yadav — Projects &amp; Hackathons</title>
+  <meta name="description" content="Full-stack developer and competitive programmer in Kanpur, India. Explore Shikhar Yadav’s projects in mobile development, machine learning, and real-time systems.">
+  <link rel="canonical" href="https://shikhar-yadav.netlify.app/">
+  <meta property="og:title" content="Shikhar Yadav — Projects &amp; Hackathons">
+  <meta property="og:description" content="From offline payments to a digital twin of India’s climate. A selection of my software projects and hackathon builds.">
+  <meta property="og:image" content="https://shikhar-yadav.netlify.app/assets/cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="preload" href="assets/fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/particles.js" defer></script>
+  <script src="js/work.js" defer></script>
+  <script src="js/site.js" defer></script>
+  <script src="js/stats.js" defer></script>
 </head>
-
-<body>
-
-    <header>
-        <nav>
-            <a href="#top" class="brand"><span class="bracket">&lt;</span>Shikhar Yadav<span
-                    class="bracket">/&gt;</span></a>
-            <div class="nav-links">
-                <a href="#about">about</a>
-                <a href="#coding">profiles</a>
-                <a href="#skills">tech stack</a>
-                <a href="#projects">projects</a>
-                <a href="#hackathons">hackathons</a>
-                <a href="#contact">connect with me</a>
-            </div>
-            <a href="https://www.linkedin.com/in/shikhar-yadav-16733330a/" target="_blank" rel="noopener"
-                class="nav-cta js-say-hi">say hi ↗</a>
-            <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
-        </nav>
-        <div class="mobile-menu" id="mobileMenu">
-            <a href="#about">about</a>
-            <a href="#coding">profiles</a>
-            <a href="#skills">tech stack</a>
-            <a href="#projects">projects</a>
-            <a href="#hackathons">hackathons</a>
-            <a href="#contact">connect with me</a>
-            <a href="https://www.linkedin.com/in/shikhar-yadav-16733330a/" target="_blank" rel="noopener">say hi ↗</a>
+<body id="top">
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M3 12h18M12 3v18"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .8a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2.14c-3.2.7-3.88-1.35-3.88-1.35-.52-1.32-1.28-1.67-1.28-1.67-1.04-.72.08-.7.08-.7 1.16.08 1.76 1.19 1.76 1.19 1.02 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.56-.29-5.25-1.28-5.25-5.69 0-1.25.45-2.28 1.19-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.03 11.03 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.81 1.18 1.84 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.35.78 1.06.78 2.14v3.12c0 .31.2.67.79.56A11.5 11.5 0 0 0 12 .8Z"/></symbol>
+    <symbol id="spark" viewBox="0 0 32 32"><path d="M16 0v32M0 16h32M4.7 4.7l22.6 22.6M4.7 27.3 27.3 4.7" stroke-width="5.6" stroke-linecap="butt"/></symbol>
+  </svg>
+  <a class="skip" href="#projects">Skip to projects</a>
+  <header class="header">
+    <a class="brand" href="#top" aria-label="Shikhar Yadav, home"><svg aria-hidden="true"><use href="#spark"/></svg>Shikhar</a>
+    <nav id="nav" aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#hackathons">Hackathons</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="pill email" href="mailto:shikharyadav704@gmail.com">Email me <svg aria-hidden="true"><use href="#out"/></svg></a>
+    <button class="menu" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="name">
+      <h1 id="name" aria-label="Shikhar Yadav"><span>Shikhar</span><span>Yadav</span></h1>
+      <canvas id="particles" aria-hidden="true"></canvas>
+      <div class="intro">
+        <p>I’m <strong>Shikhar Yadav</strong>, a full-stack developer and competitive programmer based in Kanpur, India.</p>
+        <div class="actions">
+          <a class="pill" href="#projects">View projects <svg class="down" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="pill outline" href="https://github.com/Shikharyadav25" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#github"/></svg> GitHub</a>
         </div>
-    </header>
-
-    <main id="top">
-
-        <!-- HERO -->
-        <section class="hero">
-            <div class="wrap">
-                <div class="hero-inner">
-                    <div class="eyebrow">$ who am i?</div>
-                    <h1 id="heroName"><span id="typewriter"></span><span class="cursor"></span></h1>
-                    <div class="role-line">Full-Stack Developer <span>·</span> Competitive Programmer <span>·</span> Tech
-                        Enthusiast</div>
-                    <p class="lede">
-                        Third Year Computer Science Engineering student at <br><b>Pranveer Singh Institute of
-                            Technology,
-                            Kanpur</b><br>Building and learning tech everyday.
-                    </p>
-                    <div class="btn-row">
-                        <a href="#projects" class="btn btn-primary">View projects →</a>
-                        <a href="https://www.linkedin.com/in/shikhar-yadav-16733330a/" target="_blank" rel="noopener"
-                            class="btn btn-ghost js-say-hi">Say hi</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="ticker">
-                <div class="ticker-track" id="tickerTrack"></div>
-            </div>
-        </section>
-
-        <!-- ABOUT -->
-        <section id="about">
-            <div class="wrap">
-                <div class="section-head reveal">
-                    <div class="eyebrow">// 01 — about</div>
-                    <h2>Still learning, already shipping.</h2>
-                </div>
-
-                <div class="about-grid">
-                    <div class="about-text reveal">
-                        <p>
-                            I'm a <b>Computer Science Engineering student</b> at Pranveer Singh Institute of
-                            Technology, Kanpur, and I like building things end to end — from the
-                            database schema and backend logic to the interface someone actually clicks.
-                        </p>
-                        <p>
-                            My project work spans <b>civic tech</b> — Civic Connect, an issue-reporting platform
-                            with live maps and Firebase auth — and <b>applied machine learning</b> — Stock Bull,
-                            an AI-assisted stock prediction platform combining ensemble models with news
-                            sentiment analysis.
-                        </p>
-                        <p>
-                            Outside of building, I'm an active <b>competitive programmer</b>, regularly solving
-                            problems across LeetCode, Codeforces, and CodeChef.
-                        </p>
-
-                        <div class="coursework">
-                            <span>Operating Systems</span>
-                            <span>Computer Architecture</span>
-                            <span>Data Structures and Algorithms</span>
-                            <span>Discrete Mathematics</span>
-                            <span>Object Oriented Programming</span>
-                            <span>DataBase Management Systems</span>
-                        </div>
-                    </div>
-
-                    <div class="code-card reveal">
-                        <div class="code-head">
-                            <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
-                            profile.json
-                        </div>
-                        <pre>{
-  <span class="k">"name"</span>: <span class="s">"Shikhar Yadav"</span>,
-  <span class="k">"education"</span>: <span class="s">"B.Tech CSE @ PSIT, Kanpur"</span>,
-  <span class="k">"focus"</span>: [
-    <span class="s">"Full-Stack Development"</span>,
-    <span class="s">"Applied Machine Learning"</span>
-  ],
-  <span class="k">"activeOn"</span>: [
-    <span class="s">"LeetCode"</span>, <span class="s">"Codeforces"</span>, <span class="s">"CodeChef"</span>
-  ],
-  <span class="k">"status"</span>: <span class="s">"open to opportunities"</span>
-}</pre>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- CODING PROFILES -->
-        <section id="coding">
-            <div class="wrap">
-                <div class="section-head reveal">
-                    <div class="eyebrow">// 02 — problem solving</div>
-                    <h2>Where I spend my practice time.</h2>
-                    <p class="sub">Pulled live from each platform's public API — refreshes every time this page loads.
-                    </p>
-                </div>
-
-                <div class="profile-grid reveal">
-                    <div class="profile-card">
-                        <div class="profile-head">
-                            <div class="badge badge-lc">LC</div>
-                            <div>
-                                <h3>LeetCode</h3>
-                                <a href="https://leetcode.com/shikharyadav07" target="_blank" rel="noopener"
-                                    class="handle">@shikharyadav07 ↗</a>
-                            </div>
-                        </div>
-                        <div class="profile-body" id="lc-body">
-                            <div class="skeleton-line"></div>
-                            <div class="skeleton-line short"></div>
-                        </div>
-                    </div>
-
-                    <div class="profile-card">
-                        <div class="profile-head">
-                            <div class="badge badge-cf">CF</div>
-                            <div>
-                                <h3>Codeforces</h3>
-                                <a href="https://codeforces.com/profile/shikharyadav595" target="_blank" rel="noopener"
-                                    class="handle">@shikharyadav595 ↗</a>
-                            </div>
-                        </div>
-                        <div class="profile-body" id="cf-body">
-                            <div class="skeleton-line"></div>
-                            <div class="skeleton-line short"></div>
-                        </div>
-                    </div>
-
-                    <div class="profile-card">
-                        <div class="profile-head">
-                            <div class="badge badge-cc">CC</div>
-                            <div>
-                                <h3>CodeChef</h3>
-                                <a href="https://www.codechef.com/users/shikhar_77" target="_blank" rel="noopener"
-                                    class="handle">@shikhar_77 ↗</a>
-                            </div>
-                        </div>
-                        <div class="profile-body" id="cc-body">
-                            <div class="skeleton-line"></div>
-                            <div class="skeleton-line short"></div>
-                        </div>
-                    </div>
-                </div>
-                <p class="live-note">Live data via Codeforces' official API and community-maintained LeetCode/CodeChef
-                    APIs — if a platform is briefly unreachable, a direct profile link takes its place.</p>
-            </div>
-        </section>
-
-        <!-- SKILLS -->
-        <section id="skills">
-            <div class="wrap">
-                <div class="section-head reveal">
-                    <div class="eyebrow">// 03 — tech stack</div>
-                    <h2>Tools I reach for.</h2>
-                </div>
-
-                <div class="skill-groups reveal">
-                    <div class="skill-group">
-                        <h3>Languages</h3>
-                        <div class="chip-row">
-                            <span class="chip"><img
-                                    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"
-                                    onerror="this.remove()">Java</span>
-                            <span class="chip"><img
-                                    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
-                                    onerror="this.remove()">Python</span>
-                            <span class="chip"><img
-                                    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg"
-                                    onerror="this.remove()">C</span>
-                            <span class="chip"><svg class="dbicon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2">
-                                    <ellipse cx="12" cy="5" rx="8" ry="3" />
-                                    <path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5" />
-                                    <path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3" />
-                                </svg>SQL</span>
-                            <span class="chip"><img
-                                    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
-                                    onerror="this.remove()">JavaScript</span>
-                            <span class="chip"><img
-                                    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg"
-                                    onerror="this.remove()">TypeScript</span>
-                        </div>
-                    </div>
-                    <div class="skill-group">
-                        <h3>Frontend</h3>
-                        <div class="chip-row">
-                            <span class="chip"><img
-                                    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
-                                    onerror="this.remove()">React</span>
-                            <span class="chip"><img class="invert"
-                                    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg"
-                                    onerror="this.remove()">Next.js</span>
-                            <span class="chip"><img
-                                    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg"
-                                    onerror="this.remove()">Tailwind CSS</span>
-                        </div>
-                    </div>
-                    <div class="skill-group">
-                        <h3>Backend</h3>
-                        <div class="chip-row">
-                            <span class="chip"><img
-                                    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"
-                                    onerror="this.remove()">Node.js</span>
-                            <span class="chip"><img class="invert"
-                                    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg"
-                                    onerror="this.remove()">Express</span>
-                        </div>
-                    </div>
-                    <div class="skill-group">
-                        <h3>Data &amp; ML</h3>
-                        <div class="chip-row">
-                            <span class="chip"><img
-                                    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg"
-                                    onerror="this.remove()">TensorFlow</span>
-                            <span class="chip"><img
-                                    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg"
-                                    onerror="this.remove()">Matplotlib</span>
-                            <span class="chip">Streamlit</span>
-                        </div>
-                    </div>
-                    <div class="skill-group" style="grid-column: span 2;">
-                        <h3>Tools &amp; Infra</h3>
-                        <div class="chip-row">
-                            <span class="chip"><img
-                                    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg"
-                                    onerror="this.remove()">Docker</span>
-                            <span class="chip"><img
-                                    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"
-                                    onerror="this.remove()">Git</span>
-                            <span class="chip"><img class="invert"
-                                    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"
-                                    onerror="this.remove()">GitHub</span>
-                            <span class="chip"><img
-                                    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg"
-                                    onerror="this.remove()">Firebase</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- PROJECTS -->
-        <section id="projects">
-            <div class="wrap">
-                <div class="section-head reveal">
-                    <div class="eyebrow">// 04 — projects</div>
-                    <h2>A few things I've built.</h2>
-                </div>
-
-                <div class="project reveal">
-                    <div class="project-num">01</div>
-                    <div>
-                        <div class="project-top">
-                            <h3>Civic Connect</h3>
-                            <span class="project-tag">live</span>
-                        </div>
-                        <p class="desc">
-                            A civic issue-reporting platform that lets residents mark problems directly on an
-                            interactive map and track resolution status in real time. Firebase-based Google
-                            sign-in keeps every report tied to a persistent user profile, wrapped in a
-                            responsive React interface built to keep submitting and tracking friction-free.
-                        </p>
-                        <div class="tech-row">
-                            <span>React</span><span>Firebase</span><span>Google Auth</span><span>Interactive
-                                Maps</span><span>Tailwind CSS</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://civiccconnect.vercel.app/" target="_blank" rel="noopener" class="live">↗
-                                Live demo</a>
-                            <a href="https://github.com/Shikharyadav25/Civic-Connect" target="_blank" rel="noopener">↗
-                                View code</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project reveal">
-                    <div class="project-num">02</div>
-                    <div>
-                        <div class="project-top">
-                            <h3>Stock Bull</h3>
-                            <span class="project-tag">76.38% test accuracy</span>
-                        </div>
-                        <p class="desc">
-                            An AI-assisted stock prediction platform combining Random Forest, XGBoost, and
-                            LightGBM models with sentiment signals pulled from Google News and FinBERT, layered
-                            on top of historical NSE price data. PostgreSQL handles storage, while a Streamlit
-                            and Matplotlib dashboard surfaces technical indicators, charts, and confidence scores.
-                        </p>
-                        <div class="tech-row">
-                            <span>Python</span><span>scikit-learn</span><span>XGBoost</span><span>LightGBM</span><span>FinBERT</span><span>PostgreSQL</span><span>Streamlit</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/Shikharyadav25/Stock-Bull" target="_blank" rel="noopener">↗ View
-                                code</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project reveal">
-                    <div class="project-num">03</div>
-                    <div>
-                        <div class="project-top">
-                            <h3>Match Studio</h3>
-                            <span class="project-tag">real-time analytics</span>
-                        </div>
-                        <p class="desc">
-                            A production-grade, highly resilient real-time sports dashboard that broadcasts live match scores and ball-by-ball commentary to connected clients over WebSockets. Features a custom selective subscribe/unsubscribe protocol, type-safe database layer with Drizzle ORM + PostgreSQL, Arcjet Security Gateway for rate limiting and bot detection, Redis Pub/Sub for cross-instance sync, and Site24x7 APM monitoring.
-                        </p>
-                        <div class="tech-row">
-                            <span>React</span><span>Node.js</span><span>WebSockets</span><span>PostgreSQL</span><span>Drizzle ORM</span><span>Redis</span><span>Arcjet</span><span>Docker</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/Shikharyadav25/Match-Studio" target="_blank" rel="noopener">↗ View code</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project reveal">
-                    <div class="project-num">04</div>
-                    <div>
-                        <div class="project-top">
-                            <h3>DSA Tracker</h3>
-                            <span class="project-tag">practice tool</span>
-                        </div>
-                        <p class="desc">
-                            A full-stack tracker for logging and reviewing DSA practice — organizing solved
-                            problems by topic and platform so revision has structure instead of scattered
-                            notes and browser tabs.
-                        </p>
-                        <div class="tech-row">
-                            <span>TypeScript</span><span>React</span><span>Node.js</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/Shikharyadav25/DSA-Tracker" target="_blank" rel="noopener">↗
-                                View code</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project reveal">
-                    <div class="project-num">05</div>
-                    <div>
-                        <div class="project-top">
-                            <h3>littleshell</h3>
-                            <span class="project-tag">systems programming</span>
-                        </div>
-                        <p class="desc">
-                            A Unix shell built from scratch in C — parsing commands and handling process
-                            execution directly via fork/exec, without leaning on any external shell library.
-                        </p>
-                        <div class="tech-row">
-                            <span>C</span><span>Makefile</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/Shikharyadav25/shell" target="_blank" rel="noopener">↗ View
-                                code</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- HACKATHONS -->
-        <section id="hackathons">
-            <div class="wrap">
-                <div class="section-head reveal">
-                    <div class="eyebrow">// 05 — hackathons</div>
-                    <h2>Hackathons &amp; Builds.</h2>
-                    <p class="sub">Building and scaling prototype systems under constraints and tight deadlines.</p>
-                </div>
-
-                <div class="hackathon-grid reveal">
-                    <!-- MIRR -->
-                    <div class="hackathon-card mirr-card">
-                        <div class="hackathon-badge isro">ISRO Hackathon</div>
-                        <div class="hackathon-content">
-                            <h3>MIRR</h3>
-                            <div class="hackathon-subtitle">India Climate Digital Twin</div>
-                            <p class="desc">
-                                A 2D spatiotemporal geospatial reanalysis and prognostic forecasting platform built for the ISRO Bhartiya Antariksh Hackathon. It enables interactive climate visualization and prognostic environmental trends forecasting.
-                            </p>
-                            <div class="tech-row">
-                                <span>Python</span><span>PyTorch</span><span>Streamlit</span><span>Geospatial Data</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://ananaydubey-mirr.hf.space/" target="_blank" rel="noopener" class="live">↗ Live demo</a>
-                                <a href="https://github.com/Shikharyadav25/ISRO--Climate-Visuals" target="_blank" rel="noopener">↗ View code</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- CureMe -->
-                    <div class="hackathon-card cureme-card">
-                        <div class="hackathon-badge iit">IIT Delhi Hackathon</div>
-                        <div class="hackathon-content">
-                            <h3>CureMe AI</h3>
-                            <div class="hackathon-subtitle">Your AI Health Companion</div>
-                            <p class="desc">
-                                Developed for Devcation Hack-n-Solve @ IIT Delhi. An AI health assistant offering voice and image intelligence to inspect meals, check allergies, and log symptoms. Features multilingual chat support in 6 regional languages and a nearby clinic finder.
-                            </p>
-                            <div class="tech-row">
-                                <span>React</span><span>Next.js</span><span>AI Chat</span><span>Image &amp; Voice Intelligence</span><span>Vercel</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://cureme-eight.vercel.app/" target="_blank" rel="noopener" class="live">↗ Live demo</a>
-                                <a href="https://unstop.com/hackathons/devcation-hack-n-solve-iit-delhi-1659241" target="_blank" rel="noopener">↗ Hackathon info</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Project Orion -->
-                    <div class="hackathon-card orion-card">
-                        <div class="hackathon-badge ey">EY Techathon 6.0</div>
-                        <div class="hackathon-content">
-                            <h3>Project Orion</h3>
-                            <div class="hackathon-subtitle">Agentic AI Loan Assistant</div>
-                            <p class="desc">
-                                Created for EY Techathon 6.0 (partnered with Tata Capital). A dual-mode Agentic AI Personal Loan system comprising an orchestrating Master Agent and specialized worker agents (Sales, Verification, Underwriting) alongside a traditional wizard flow.
-                            </p>
-                            <div class="tech-row">
-                                <span>React</span><span>Agentic AI</span><span>Underwriting APIs</span><span>Tailwind CSS</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://porion.netlify.app/" target="_blank" rel="noopener" class="live">↗ Live demo</a>
-                                <a href="https://unstop.com/competitions/crp-ey-techathon-60-ey-1552002" target="_blank" rel="noopener">↗ Techathon info</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- CONTACT -->
-        <section id="contact">
-            <div class="wrap">
-                <div class="contact-box reveal">
-                    <div class="eyebrow" style="justify-content:center;">// 06 — connect</div>
-                    <h2>Let's connect.</h2>
-                    <p>Open to internships, collaborations, and interesting problems. My inbox is always open.</p>
-                    <div class="social-row">
-                        <a href="mailto:shikharyadav704@gmail.com" class="btn btn-primary js-say-hi">Email me ↗</a>
-                        <a href="https://github.com/Shikharyadav25" target="_blank" rel="noopener"
-                            class="btn btn-ghost">GitHub</a>
-                        <a href="https://www.linkedin.com/in/shikhar-yadav-16733330a/" target="_blank" rel="noopener"
-                            class="btn btn-ghost">LinkedIn</a>
-                        <a href="https://leetcode.com/shikharyadav07" target="_blank" rel="noopener"
-                            class="btn btn-ghost">LeetCode</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-    </main>
-
-    <footer>
-        <div class="wrap footer-inner">
-            <span>© 2026 Shikhar Yadav</span>
-            <span>built with intent, not a template</span>
+      </div>
+      <div class="hero-edge meta">
+        <span class="status">Open to work</span>
+        <a href="#projects">Scroll to explore <svg class="down" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </section>
+    <div class="tape" aria-hidden="true">
+      <div class="ticker">
+        <span>Full-stack</span><span>Machine learning</span><span>Hackathons</span><span>Competitive programming</span>
+      </div>
+    </div>
+    <section id="projects" class="projects section" aria-labelledby="selected">
+      <div class="heading">
+        <h2 id="selected">Selected projects</h2>
+        <div class="controls">
+          <span class="meta count" aria-live="polite"></span>
+          <button class="round prev" aria-label="Previous project"><svg class="left" aria-hidden="true"><use href="#arrow"/></svg></button>
+          <button class="round next" aria-label="Next project"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
         </div>
-    </footer>
-
-    <script src="js/menu.js" defer></script>
-    <script src="js/animations.js" defer></script>
-    <script src="js/stats.js" defer></script>
-
+      </div>
+      <div class="rail" role="region" aria-label="Featured projects" aria-roledescription="carousel"></div>
+      <div id="more">
+        <div class="subhead"><h3>More projects</h3><a href="https://github.com/Shikharyadav25?tab=repositories" target="_blank" rel="noopener">All on GitHub <svg aria-hidden="true"><use href="#out"/></svg></a></div>
+        <div class="project-list"></div>
+      </div>
+      <noscript><a href="https://github.com/Shikharyadav25">Explore my projects on GitHub ↗</a></noscript>
+    </section>
+    <section id="hackathons" class="light section" aria-labelledby="hack-title">
+      <h2 id="hack-title">Hackathons<svg aria-hidden="true"><use href="#spark"/></svg></h2>
+      <div class="events"></div>
+      <noscript><a href="https://github.com/Shikharyadav25/MIRR">MIRR</a> · <a href="https://cureme-eight.vercel.app/">CureMe AI</a> · <a href="https://porion.netlify.app/">Project Orion</a></noscript>
+    </section>
+    <section class="section" id="about" aria-labelledby="about-title">
+      <h2 id="about-title" class="meta"><svg aria-hidden="true"><use href="#spark"/></svg> About me</h2>
+      <p class="story">I study computer science at <strong>PSIT, Kanpur.</strong> I like working on both sides of the screen, from the database behind a live score to the interface a fan follows. Between builds, I compete in programming contests.</p>
+      <div class="bio">
+        <div id="skills">
+          <h3>My toolkit</h3>
+          <dl>
+            <div><dt>Languages</dt><dd>Java, Python, C, SQL, JavaScript, TypeScript</dd></div>
+            <div><dt>Web</dt><dd>React, Next.js, Tailwind CSS, Node.js, Express</dd></div>
+            <div><dt>Data &amp; ML</dt><dd>PostgreSQL, Redis, TensorFlow, PyTorch, Streamlit</dd></div>
+            <div><dt>Tools</dt><dd>Git, Docker, Firebase, GitHub</dd></div>
+          </dl>
+        </div>
+        <div id="coding">
+          <h3>Competitive programming</h3>
+          <a href="https://leetcode.com/shikharyadav07" target="_blank" rel="noopener">LeetCode <span id="lc">@shikharyadav07</span><svg aria-hidden="true"><use href="#out"/></svg></a>
+          <a href="https://codeforces.com/profile/shikharyadav595" target="_blank" rel="noopener">Codeforces <span id="cf">@shikharyadav595</span><svg aria-hidden="true"><use href="#out"/></svg></a>
+          <a href="https://www.codechef.com/users/shikhar_77" target="_blank" rel="noopener">CodeChef <span id="cc">@shikhar_77</span><svg aria-hidden="true"><use href="#out"/></svg></a>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="meta status">Open to internships &amp; collaborations</div>
+      <h2 id="contact-title">Let’s build<span>.</span></h2>
+      <div class="actions">
+        <a class="pill" href="mailto:shikharyadav704@gmail.com">shikharyadav704@gmail.com <svg aria-hidden="true"><use href="#out"/></svg></a>
+        <button class="round copy" aria-label="Copy email address" title="Copy email address"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 4V3H3v13h1"/></svg></button>
+        <span class="copy-status" role="status"></span>
+      </div>
+      <div class="socials">
+        <a href="https://github.com/Shikharyadav25" target="_blank" rel="noopener">GitHub <svg aria-hidden="true"><use href="#out"/></svg></a>
+        <a href="https://www.linkedin.com/in/shikhar-yadav-16733330a/" target="_blank" rel="noopener">LinkedIn <svg aria-hidden="true"><use href="#out"/></svg></a>
+        <a href="https://leetcode.com/shikharyadav07" target="_blank" rel="noopener">LeetCode <svg aria-hidden="true"><use href="#out"/></svg></a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <span>© <span id="year">2026</span> Shikhar Yadav</span>
+    <a href="#top">Back to top <svg class="up" aria-hidden="true"><use href="#arrow"/></svg></a>
+  </footer>
+  <dialog aria-labelledby="detail-name">
+    <div class="dialog-header">
+      <span class="meta position"></span>
+      <button class="round close" aria-label="Close project" autofocus><svg aria-hidden="true"><use href="#plus"/></svg></button>
+    </div>
+    <div class="detail" aria-live="polite"></div>
+    <div class="dialog-footer">
+      <button class="step back" aria-label="Previous project"><svg class="left" aria-hidden="true"><use href="#arrow"/></svg></button>
+      <div class="actions"></div>
+      <button class="step forward" aria-label="Next project"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+    </div>
+  </dialog>
 </body>
-
 </html>
